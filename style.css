@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: #FE5122;
+    color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    height: 778px;
+    color: white;
+    text-align: center;
+}
+
+.left {
+    background-color: #348CFB;
+    width: 25%;
+}
+
+.center {
+    background-color: #4B3B89;
+    width: 50%;
+}
+
+.right {
+    background-color: #1A8A2B;
+    width: 25%;
+}
+
+.footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    background-color: #FF2C93;
+}
